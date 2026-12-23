@@ -1,0 +1,26 @@
+# Python 3.11 or 3.12 (tested with 3.12). Exact tested versions: requirements.lock.txt
+
+# --- Models -------------------------------------------------------------
+torch>=2.6                      # CPU wheels by default on Windows from PyPI
+torchvision                     # required by the Gemma image processors
+transformers>=5.27              # Gemma 4 and EmbeddingGemma 2 architectures
+sentence-transformers>=6.1.0    # minimum stated on the EmbeddingGemma 2 card
+accelerate>=1.0
+pillow>=10
+
+# --- Backend ------------------------------------------------------------
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9         # multipart uploads in FastAPI
+pydantic-settings>=2.4
+httpx>=0.27
+chromadb>=1.0
+pypdf>=5
+python-docx>=1.1
+
+# --- Frontend -----------------------------------------------------------
+streamlit>=1.45
+
+# --- Testing and sample data --------------------------------------------
+pytest>=8
+fpdf2>=2.8                      # builds the sample PDF

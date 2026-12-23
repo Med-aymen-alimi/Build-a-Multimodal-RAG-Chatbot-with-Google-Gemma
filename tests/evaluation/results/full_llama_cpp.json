@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-23T16:46:58",
+  "machine": "Windows 10, Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "embedding_model": "google/embeddinggemma-2",
+  "generation_model": "google/gemma-4-E2B-it",
+  "generation_backend": "llama_cpp",
+  "settings": {
+    "chunk_size": 1000,
+    "chunk_overlap": 150,
+    "top_k_text": 4,
+    "top_k_images": 2,
+    "text_score_threshold": 0.6,
+    "image_score_threshold": 0.65,
+    "temperature": 1.0,
+    "embedding_dim": 768
+  },
+  "ingestion": {
+    "attempted": 7,
+    "succeeded": 7,
+    "success_rate": 1.0,
+    "seconds_per_item": {
+      "harvest_chart.png": 23.61,
+      "leafnet_architecture.png": 10.68,
+      "sprig4_operations.txt": 1.32,
+      "sprig4_team_handbook.docx": 0.66,
+      "sprig4_technical_report.pdf": 1.14,
+      "telemetry_pipeline.png": 10.63,
+      "Pilot budget note": 0.31
+    },
+    "errors": {}
+  },
+  "retrieval": {
+    "summary": {
+      "text": {
+        "questions": 9,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.407,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": 1.0
+      },
+      "image": {
+        "questions": 3,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": 1.0
+      },
+      "unanswerable_with_nothing_retrieved": 0.333,
+      "median_latency_s": 0.17
+    },
+    "score_ranges": {
+      "text": {
+        "relevant": {
+          "n": 13,
+          "min": 0.5745,
+          "max": 0.835
+        },
+        "irrelevant": {
+          "n": 92,
+          "min": 0.4607,
+          "max": 0.7706
+        }
+      },
+      "image": {
+        "relevant": {
+          "n": 3,
+          "min": 0.7056,
+          "max": 0.8103
+        },
+        "irrelevant": {
+          "n": 42,
+          "min": 0.476,
+          "max": 0.6808
+        }
+      }
+    },
+    "questions": [
+      {
+        "id": "battery",
+        "category": "text",
+        "passed_threshold": [
+          "sprig4_operations.txt:0.825",
+          "Pilot budget note:0.746",
+          "sprig4_technical_report.pdf:0.726",
+          "sprig4_team_handbook.docx:0.706"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "charging",
+        "category": "text",
+        "passed_threshold": [
+          "sprig4_operations.txt:0.634"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "error-code",
+        "category": "text",
+        "passed_threshold": [
+          "sprig4_operations.txt:0.685",
+          "sprig4_operations.txt:0.643",
+          "sprig4_technical_report.pdf:0.629",
+          "sprig4_technical_report.pdf:0.608"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "release-day",
+        "category": "text",
+        "passed_threshold": [
+          "sprig4_team_handbook.docx:0.715",
+          "Pilot budget note:0.604"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "paging",
+        "category": "text",
+        "passed_threshold": [
+          "sprig4_team_handbook.docx:0.685",
+          "Pilot budget note:0.601"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "accuracy",
+        "category": "pdf",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.794",
+          "sprig4_technical_report.pdf:0.655",
+          "sprig4_technical_report.pdf:0.634",
+          "sprig4_operations.txt:0.629",
+          "leafnet_architecture.png:0.677"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "retention",
+        "category": "pdf",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.754",
+          "sprig4_technical_report.pdf:0.654",
+          "sprig4_operations.txt:0.653",
+          "sprig4_operations.txt:0.608",
+          "leafnet_architecture.png:0.681"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "budget",
+        "category": "context",
+        "passed_threshold": [
+          "Pilot budget note:0.835",
+          "sprig4_technical_report.pdf:0.632",
+          "sprig4_operations.txt:0.621"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "architecture",
+        "category": "image",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.661",
+          "leafnet_architecture.png:0.706"
+        ],
+        "modality": "image",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "pipeline",
+        "category": "image",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.604",
+          "telemetry_pipeline.png:0.810"
+        ],
+        "modality": "image",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "harvest",
+        "category": "image",
+        "passed_threshold": [
+          "sprig4_operations.txt:0.671",
+          "sprig4_technical_report.pdf:0.648",
+          "Pilot budget note:0.601",
+          "harvest_chart.png:0.737"
+        ],
+        "modality": "image",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "battery-fr",
+        "category": "multilingual",
+        "passed_threshold": [
+          "sprig4_operations.txt:0.804",
+          "Pilot budget note:0.734",
+          "sprig4_technical_report.pdf:0.718",
+          "sprig4_team_handbook.docx:0.717"
+        ],
+        "modality": "text",
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "reciprocal_rank": 1.0,
+        "relevant_passed_threshold": true
+      },
+      {
+        "id": "price",
+        "category": "unanswerable",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.771",
+          "sprig4_operations.txt:0.766",
+          "Pilot budget note:0.762",
+          "sprig4_team_handbook.docx:0.702"
+        ]
+      },
+      {
+        "id": "ceo",
+        "category": "unanswerable",
+        "passed_threshold": [
+          "sprig4_technical_report.pdf:0.703",
+          "sprig4_operations.txt:0.610",
+          "sprig4_technical_report.pdf:0.603"
+        ]
+      },
+      {
+        "id": "off-topic",
+        "category": "unanswerable",
+        "passed_threshold": []
+      }
+    ]
+  },
+  "answers": {
+    "summary": {
+      "answered_without_error": "15/15",
+      "answer_relevance_keyword_proxy": 1.0,
+      "source_attribution_cited_relevant": 1.0,
+      "citation_precision": 1.0,
+      "groundedness_numeric_support_proxy": 1.0,
+      "groundedness_semantic": "not evaluated",
+      "abstention_on_unanswerable": 0.667,
+      "median_model_latency_s": 7.05,
+      "max_model_latency_s": 33.6
+    },
+    "questions": [
+      {
+        "id": "battery",
+        "category": "text",
+        "seconds": 6.9,
+        "answer": "The Sprig-4 runs for 6.5 hours on a full battery under normal load [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "charging",
+        "category": "text",
+        "seconds": 3.3,
+        "answer": "A full charge takes 90 minutes on the standard dock [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "error-code",
+        "category": "text",
+        "seconds": 6.0,
+        "answer": "Error code E-17 means the irrigation nozzle is blocked [1, 2].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "release-day",
+        "category": "text",
+        "seconds": 3.7,
+        "answer": "Software releases for the Sprig-4 fleet are deployed on Tuesdays only [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "paging",
+        "category": "text",
+        "seconds": 4.2,
+        "answer": "The secondary engineer is paged if the primary does not acknowledge within 15 minutes [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "accuracy",
+        "category": "pdf",
+        "seconds": 17.2,
+        "answer": "LeafNet reaches 92.4 percent accuracy on the held-out test set [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "retention",
+        "category": "pdf",
+        "seconds": 18.9,
+        "answer": "Leaf photographs are kept for 30 days and are then deleted unless they were flagged for model retraining [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "budget",
+        "category": "context",
+        "seconds": 10.6,
+        "answer": "The approved budget for the Sprig-4 pilot in 2026 is 180,000 euros [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "architecture",
+        "category": "image",
+        "seconds": 33.6,
+        "answer": "The LeafNet convolutional neural network architecture includes the following layers: Input with a size of 224x224x3 [2]. It then has a Conv 3x3 layer with 32 filters [2]. This is followed by a Max pool layer with a kernel size of 2x2 [2]. Next is a Conv 3x3 layer with 64 filters [2]. This is followed by a Max pool layer with a kernel size of 2x2 [2]. Then there is a Dense layer with 128 units [2]. Finally, there is a Softmax layer with 4 classes [2].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0
+      },
+      {
+        "id": "pipeline",
+        "category": "image",
+        "seconds": 12.0,
+        "answer": "MQTT broker comes after the edge gateway in the telemetry data pipeline [2].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0
+      },
+      {
+        "id": "harvest",
+        "category": "image",
+        "seconds": 15.9,
+        "answer": "In April, 260 kilograms of tomatoes were harvested [4].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0
+      },
+      {
+        "id": "battery-fr",
+        "category": "multilingual",
+        "seconds": 7.2,
+        "answer": "Le Sprig-4 fonctionne pendant 6,5 heures avec une batterie pleine sous une charge normale [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "keywords_present": true,
+        "cited_a_relevant_source": true,
+        "citation_precision": 1.0,
+        "unsupported_numbers": []
+      },
+      {
+        "id": "price",
+        "category": "unanswerable",
+        "seconds": 5.8,
+        "answer": "The knowledge base does not contain enough information to answer this.",
+        "grounding": "insufficient",
+        "used_model": true,
+        "abstained": true
+      },
+      {
+        "id": "ceo",
+        "category": "unanswerable",
+        "seconds": 5.5,
+        "answer": "Verdant Robotics is the fictional company that developed the Sprig-4 [1].",
+        "grounding": "grounded",
+        "used_model": true,
+        "abstained": false
+      },
+      {
+        "id": "off-topic",
+        "category": "unanswerable",
+        "seconds": 0.2,
+        "answer": "The knowledge base does not contain enough information to answer this. No passage or image passed the relevance threshold. Try rephrasing, add more content, or switch to General Chat.",
+        "grounding": "insufficient",
+        "used_model": false,
+        "abstained": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+:root {
+  --blue: #1a73e8;
+  --red: #d93025;
+  --yellow: #f9ab00;
+  --green: #188038;
+  --ink: #202124;
+  --muted: #5f6368;
+  --line: #dadce0;
+  --surface: #f8f9fa;
+}
+
+html, body, .stApp, .stMarkdown, button, input, textarea {
+  font-family: "Google Sans", "Product Sans", "Segoe UI", Roboto, system-ui, sans-serif;
+}
+
+/* Four-colour strip along the top of the page */
+.stApp::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 4px;
+  z-index: 1000000;
+  background: linear-gradient(90deg,
+    var(--blue) 0 25%, var(--red) 25% 50%, var(--yellow) 50% 75%, var(--green) 75% 100%);
+}
+
+.block-container { max-width: 980px; padding-top: 4.5rem; }
+
+[data-testid="stSidebar"] { border-right: 1px solid var(--line); }
+
+.stButton > button, .stDownloadButton > button, .stFormSubmitButton > button {
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  transition: box-shadow 120ms, border-color 120ms;
+}
+.stButton > button:hover, .stFormSubmitButton > button:hover {
+  border-color: var(--blue);
+  box-shadow: 0 1px 3px rgba(60, 64, 67, 0.2);
+}
+
+.stTextInput input, .stTextArea textarea { border-radius: 12px; }
+[data-testid="stChatInput"] > div { border-radius: 24px; border: 1px solid var(--line); }
+
+[data-testid="stExpander"] details,
+[data-testid="stFileUploaderDropzone"] { border-radius: 16px; border-color: var(--line); }
+
+[data-testid="stChatMessage"] {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+  background: var(--surface);
+}
+
+.brand { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.75rem; }
+.brand-name { font-size: 1.35rem; font-weight: 600; color: var(--ink); line-height: 1.1; }
+.brand-tag { font-size: 0.75rem; color: var(--muted); }
+
+.hero { text-align: center; padding: 2.5rem 0 1.5rem; }
+.hero h1 { font-size: 2.1rem; font-weight: 500; margin-bottom: 0.4rem; }
+.hero p { color: var(--muted); max-width: 620px; margin: 0 auto; }
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  margin-bottom: 0.35rem;
+}
+.badge-blue { color: var(--blue); background: #e8f0fe; }
+.badge-green { color: var(--green); background: #e6f4ea; }
+.badge-yellow { color: #8a5d00; background: #fef7e0; }
+.badge-red { color: var(--red); background: #fce8e6; }
+.badge-grey { color: var(--muted); background: var(--surface); }
+
+@media (max-width: 640px) {
+  .block-container { padding-left: 1rem; padding-right: 1rem; }
+  .hero h1 { font-size: 1.5rem; }
+}

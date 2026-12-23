@@ -1,0 +1,18 @@
+Sprig-4 Greenhouse Robot: Operations Guide
+
+Battery and charging
+The Sprig-4 runs for 6.5 hours on a full battery under normal load. A full charge takes 90 minutes on the standard dock. When the battery drops below 15 percent the robot returns to its dock on its own.
+
+Payload and movement
+The maximum payload is 4 kilograms. The robot moves at up to 0.8 metres per second in open aisles and slows to 0.3 metres per second when it detects a person within two metres.
+
+Environment
+The robot is rated for air temperatures between 5 and 42 degrees Celsius. It must not be used while overhead misting is running.
+
+Error codes
+E-04 means a wheel motor has stalled. Check the wheels for tangled vines.
+E-17 means the irrigation nozzle is blocked. Flush the nozzle with clean water and restart the watering cycle.
+E-31 means the camera lens is fogged. Wait two minutes for the lens heater to clear it.
+
+Maintenance
+Clean the camera lens every week. Replace the air filter every three months. Lubricate the arm joints after 500 hours of use.

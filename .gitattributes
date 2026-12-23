@@ -1,0 +1,8 @@
+* text=auto
+
+# Never convert line endings in binary files.
+*.png  binary
+*.jpg  binary
+*.webp binary
+*.pdf  binary
+*.docx binary

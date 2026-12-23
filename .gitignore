@@ -1,0 +1,17 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data: uploads, databases, logs
+data/documents/
+data/images/
+data/attachments/
+data/chroma/
+data/logs/
+data/metadata.sqlite3*
+
+# Downloaded models and binaries
+.hf_cache/
+tools/
