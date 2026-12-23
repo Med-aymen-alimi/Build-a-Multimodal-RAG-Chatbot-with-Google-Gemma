@@ -251,5 +251,4 @@ Also: [Technical decisions](TECHNICAL_DECISIONS.md) · [Implementation status](I
 ## License
 
 Code: [MIT](LICENSE). Model weights are Google's, under their own terms (Apache
-2.0 according to their model cards). This project is not affiliated with or
-endorsed by Google.
+2.0 according to their model cards).
